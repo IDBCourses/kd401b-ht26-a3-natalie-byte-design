@@ -1,0 +1,71 @@
+body {
+  background-color: #1e2421;
+  color: #eeeeee;
+}
+
+header {
+  background-color: #293a31;
+}
+
+header h1,
+article h2,
+aside h3 {
+  color: #b7d5bd;
+}
+
+article {
+  background-color: #303a34;
+}
+
+article h3,
+article h4 {
+  color: #a5c5aa;
+}
+
+article p {
+  color: #dddddd;
+}
+
+aside {
+  background-color: #293a31;
+}
+
+nav a,
+aside a {
+  color: #c3ddc8;
+}
+
+footer {
+  background-color: #151b17;
+  color: #ffffff;
+}
+section[aria-label="Comments"] {
+  background-color: #465449;
+  color: #ffffff;
+  border-left: 4px solid #a3bd9f;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+section[aria-label="Comments"] p {
+  color: #ffffff;
+}
+
+aside {
+  background-color: #465449;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+aside h3 {
+  color: #ffffff;
+}
+
+aside a {
+  color: #c5d9bd;
+}
+
+aside a:hover {
+  color: #ffffff;
+}
